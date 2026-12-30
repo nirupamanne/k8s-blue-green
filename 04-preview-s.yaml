@@ -5,7 +5,8 @@ metadata:
 spec:
   selector:
     app: nginx
-    version: green
+    #version: green
+    version: blue
   ports:
     - protocol: TCP
       port: 80 # service port
