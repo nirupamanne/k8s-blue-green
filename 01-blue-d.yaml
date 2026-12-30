@@ -19,6 +19,6 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: joindevops/blue-green:1.0.0
+        image: joindevops/blue-green:1.2.0
         ports:
         - containerPort: 80    
